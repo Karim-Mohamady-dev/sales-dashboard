@@ -1,1 +1,341 @@
-{"actions":{"reset":"Reset demo data"},"app":{"name":"Northwind Sales","tagline":"Sales Dashboard"},"channels":{"instore":"In-store","marketplace":"Marketplace","online":"Online","subtitle":"Where the money comes from","title":"Sales by channel"},"chart":{"daily":"Daily","subtitle":"Revenue by day or by week","title":"Sales over time","week1":"Week 1","week2":"Week 2","weekly":"Weekly"},"footer":{"demo":"Demo data — all orders, customers and figures are fictional sample data.","madeWith":"Built with React, TypeScript, Vite and Tailwind CSS."},"header":{"greeting":"Good afternoon","subtitle":"13 – 26 November 2026","title":"Sales Dashboard"},"nav":{"chart":"Sales chart","dashboard":"Dashboard","orders":"Recent orders","products":"Top products","team":"Team"},"orders":{"action":"Action","advance":"Advance","all":"All","amount":"Amount","channel":"Channel","customer":"Customer","done":"Done","id":"Order","paid":"Paid","pending":"Pending","product":"Product","shipped":"Shipped","status":"Status","subtitle":"Advance an order's status with one tap","title":"Recent orders"},"products":{"orders":"orders","revenue":"Revenue","subtitle":"Ranked by revenue","title":"Top products"},"stats":{"avgOrder":"Average order","avgOrderSub":"Value per order","orders":"Orders","ordersSub":"Across 3 channels","target":"Target progress","targetSub":"Of the £50,000 monthly target","totalSales":"Total sales","totalSalesSub":"28 orders this period"},"target":{"remaining":"to go","subtitle":"Progress toward £50,000","title":"Monthly target"},"team":{"orders":"orders","sales":"Sales","subtitle":"Ranked by sales","title":"Team leaderboard"}}
+{
+  "nav": {
+    "links": [
+      "Pipeline",
+      "Forecast",
+      "Pricing"
+    ],
+    "cta": "Book a demo",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Revenue operations",
+    "title": "Know which deals will close before the quarter does.",
+    "subtitle": "QUOTA reads your CRM, scores every open deal against forty signals, and tells the team which three calls to make this week.",
+    "cta": "Start a 14-day trial",
+    "secondary": "See a live board",
+    "note": "No card. Connects to HubSpot or Salesforce in one click.",
+    "panel": {
+      "title": "Q4 pipeline · 34 open",
+      "chartTitle": "Weekly commit vs closed",
+      "colName": "Deal",
+      "colOwner": "Owner",
+      "colStatus": "Stage",
+      "colValue": "Value",
+      "kpis": [
+        {
+          "label": "Commit",
+          "value": "EGP 4.2m",
+          "delta": "+18%"
+        },
+        {
+          "label": "Best case",
+          "value": "EGP 6.1m",
+          "delta": "+9%"
+        },
+        {
+          "label": "Slip risk",
+          "value": "EGP 780k",
+          "delta": "-12%"
+        },
+        {
+          "label": "Win rate",
+          "value": "31%",
+          "delta": "+4pt"
+        }
+      ],
+      "bars": [
+        38,
+        52,
+        44,
+        61,
+        57,
+        72,
+        68,
+        84
+      ],
+      "rows": [
+        {
+          "name": "Nile Logistics — fleet ops",
+          "owner": "Hana",
+          "status": "Commit",
+          "tone": "good",
+          "value": "EGP 420k"
+        },
+        {
+          "name": "Cairo Bank — compliance",
+          "owner": "Omar",
+          "status": "Best case",
+          "tone": "warn",
+          "value": "EGP 690k"
+        },
+        {
+          "name": "Delta Foods — 12 seats",
+          "owner": "Sara",
+          "status": "At risk",
+          "tone": "bad",
+          "value": "EGP 180k"
+        },
+        {
+          "name": "Astra Retail — pilot",
+          "owner": "Hana",
+          "status": "Commit",
+          "tone": "good",
+          "value": "EGP 260k"
+        }
+      ]
+    }
+  },
+  "kpis": {
+    "items": [
+      {
+        "value": "1,284",
+        "label": "Deals scored",
+        "delta": "every 15 minutes"
+      },
+      {
+        "value": "6.4%",
+        "label": "Forecast error",
+        "delta": "over 8 quarters"
+      },
+      {
+        "value": "9 hrs",
+        "label": "Saved per rep",
+        "delta": "each week"
+      },
+      {
+        "value": "1 day",
+        "label": "To first board",
+        "delta": "no migration"
+      }
+    ]
+  },
+  "tabs": {
+    "eyebrow": "How it works",
+    "title": "Three screens, not thirty",
+    "items": [
+      {
+        "label": "Board",
+        "title": "One board the whole team trusts",
+        "body": "Every open deal with a score, the reason behind it and the next action. No exports, no spreadsheet that is four days stale.",
+        "bullets": [
+          "Scores refresh every 15 minutes",
+          "Reason codes on every deal",
+          "Slack digest at 8am"
+        ]
+      },
+      {
+        "label": "Forecast",
+        "title": "A commit number you can defend",
+        "body": "Weighted by stage, age, activity and buyer behaviour, then compared against what actually closed for the last eight quarters.",
+        "bullets": [
+          "Commit, best case, pipeline",
+          "Variance against history",
+          "Cuts by rep and region"
+        ]
+      },
+      {
+        "label": "Coaching",
+        "title": "Which three calls to make today",
+        "body": "The board ranks deals by how much one conversation could move them, so Monday starts with a list instead of a scrum.",
+        "bullets": [
+          "Ranked by value at risk",
+          "Notes stay on the deal",
+          "Arabic and English boards"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Built for the desk",
+    "title": "What the team actually opens",
+    "intro": "No admin console nobody visits. Four things, used every day.",
+    "items": [
+      {
+        "title": "Reads your CRM in one click",
+        "body": "OAuth into HubSpot or Salesforce. QUOTA maps stages, owners and amounts without a migration."
+      },
+      {
+        "title": "A score you can argue with",
+        "body": "Each score shows the five signals that moved it, so a rep can disagree with the number and be right."
+      },
+      {
+        "title": "Slip alerts the day it happens",
+        "body": "No reply in nine days, a champion who changed roles, a close date pushed twice."
+      },
+      {
+        "title": "Arabic and English boards",
+        "body": "Right-to-left layout for the Cairo and Riyadh teams. Same numbers, same permissions."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "Why we built it",
+    "title": "We were forecasting in a spreadsheet and lying to ourselves",
+    "body": "Every Monday the number was optimistic, every Thursday it was revised, and nobody could say which deal moved it. QUOTA started as a script that scored our own pipeline; the first week it flagged a deal everyone had written off as committed.",
+    "bullets": [
+      "Built inside a 14-person sales team",
+      "Nine quarters of forecast history",
+      "Runs on your CRM, not a copy"
+    ],
+    "photoAlt": "A sales team reviewing numbers on a screen",
+    "caption": "Monday pipeline review, Cairo"
+  },
+  "integrations": {
+    "title": "Connects to the tools already in use",
+    "items": [
+      "HubSpot",
+      "Salesforce",
+      "Slack",
+      "Gmail",
+      "Zoom",
+      "Pipedrive",
+      "Notion",
+      "Teams"
+    ]
+  },
+  "proof": {
+    "quote": "We cut forecast error from 19% to under 7% in two quarters, and the Monday review went from ninety minutes to twenty-five.",
+    "attribution": "Mariam Fouad",
+    "role": "Head of revenue, B2B software, 60 reps"
+  },
+  "plans": {
+    "eyebrow": "Pricing",
+    "title": "Priced per rep, not per feature",
+    "intro": "Every plan includes the board, scoring and the forecast. The difference is seats and history.",
+    "badge": "14 days free",
+    "items": [
+      {
+        "name": "Starter",
+        "price": "$0",
+        "period": "/ month",
+        "blurb": "Up to 3 reps",
+        "features": [
+          "3 seats",
+          "One pipeline",
+          "30-day history",
+          "Slack digest"
+        ],
+        "cta": "Start free",
+        "featured": false
+      },
+      {
+        "name": "Team",
+        "price": "$39",
+        "period": "/ rep / month",
+        "blurb": "Most teams",
+        "features": [
+          "Unlimited pipelines",
+          "8-quarter history",
+          "Coaching queue",
+          "Arabic boards",
+          "Priority support"
+        ],
+        "cta": "Start a trial",
+        "featured": true
+      },
+      {
+        "name": "Scale",
+        "price": "Talk to us",
+        "period": "",
+        "blurb": "40+ reps",
+        "features": [
+          "SSO and SCIM",
+          "Custom signals",
+          "Data residency",
+          "Named engineer"
+        ],
+        "cta": "Book a call",
+        "featured": false
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Asked before the trial, usually",
+    "items": [
+      {
+        "q": "Do we have to change CRM?",
+        "a": "No. QUOTA reads HubSpot or Salesforce through OAuth and writes nothing back unless you turn on two-way sync."
+      },
+      {
+        "q": "How long does setup take?",
+        "a": "About a day. Connect the CRM, confirm stage mapping, invite the team. Historical scoring fills in overnight."
+      },
+      {
+        "q": "What if the score is wrong?",
+        "a": "Open the deal, see the five signals that moved it, and mark it. That correction trains your workspace only."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Next step",
+    "title": "Bring one pipeline and see the number",
+    "body": "Connect your CRM on a call and we will score the open pipeline live, then compare it with what you had committed.",
+    "bullets": [
+      "30-minute call",
+      "Your data, not a demo account",
+      "Leave with the board either way"
+    ],
+    "note": "We do not keep the connection if you pass."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Work email",
+    "message": "CRM and team size",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@company.com",
+    "messagePlaceholder": "HubSpot, 12 reps",
+    "submit": "Book the call",
+    "success": "Booked. You will get a calendar invite within the hour.",
+    "error": "Check the name and work email, then send again."
+  },
+  "footer": {
+    "blurb": "QUOTA scores every open deal in your CRM and forecasts the quarter from signals, not optimism.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          "Pipeline board",
+          "Forecast",
+          "Coaching",
+          "Integrations"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Careers",
+          "Security",
+          "Status"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Book a demo",
+          "Support",
+          "LinkedIn"
+        ]
+      }
+    ],
+    "copyright": "© 2026 QUOTA, Cairo",
+    "top": "Back to top",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "QUOTA — Know which deals will close before the quarter does.",
+    "description": "QUOTA reads your CRM, scores every open deal against forty signals, and tells the team which three calls to make this week."
+  }
+}
